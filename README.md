@@ -38,7 +38,7 @@ Every run was preceded by a 3 × 256-token warm-up. Both RTX 3060 models were re
 | Model | Hardware | Solved | s/chal |
 |---|---|---|---|
 | Qwen3.8-27B (Lapilli) | V100 32GB | 9/10 | 7.67 |
-| Qwen3.8-27B (ninfer) | V100 32GB | 9/10 | 7.85 |
+| Qwen3.8-27B (ninfer) | V100 32GB | 9/10 | 6.83 |
 | Qwen3.6-35B-A3B (ninfer) | V100 32GB | 8/10 | 9.73 |
 | Qwen3.6-35B-A3B oQ4e MTP d2 | M1 Ultra 64GB | 8/10 | 17.17 |
 | Ternary-Bonsai-2.5-27B | RTX 3060 12GB | 9/10 | 18.69 |
