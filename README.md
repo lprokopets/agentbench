@@ -30,3 +30,20 @@ Authored 2026-11-23.
 | Gemma-4-26B QAT (local) | 9/10 | 34.86 |
 | Inkling-2-Mini oQ4e (local, omlx 0.8.4) | 10/10 | 45.51 |
 | v100 qwen27b (full think) | 10/10 | 165.85 |
+
+### 2026-11-28 warm-up pass
+
+Every run was preceded by a 3 × 256-token warm-up. Both RTX 3060 models were resident simultaneously (shared 12 GB), so their timings are pessimistic.
+
+| Model | Hardware | Solved | s/chal |
+|---|---|---|---|
+| Qwen3.8-27B (Lapilli) | V100 32GB | 9/10 | 7.67 |
+| Qwen3.8-27B (ninfer) | V100 32GB | 9/10 | 7.85 |
+| Qwen3.6-35B-A3B (ninfer) | V100 32GB | 8/10 | 9.73 |
+| Qwen3.6-35B-A3B oQ4e MTP d2 | M1 Ultra 64GB | 8/10 | 17.17 |
+| Ternary-Bonsai-2.5-27B | RTX 3060 12GB | 9/10 | 18.69 |
+| Inkling 2 Mini (Lapilli) | V100 32GB | 10/10 | 21.19 |
+| Qwen3.6-35B-A3B | RTX 3060 12GB | 7/10 | 34.72 |
+| Inkling 2 Mini (ninfer) | V100 32GB | 10/10 | 54.45 |
+
+Warm-up mattered most for Lapilli Qwen (10.03 → 7.67 s/chal) and Inkling (65.48 → 54.45). Full tables, incl. llm-benchmark, in `results/RESULTS-2026-11-28.md`.
