@@ -31,19 +31,19 @@ Authored 2026-11-23.
 | Inkling-2-Mini oQ4e (local, omlx 0.8.4) | 10/10 | 45.51 |
 | v100 qwen27b (full think) | 10/10 | 165.85 |
 
-### 2026-11-28 warm-up pass
+### 2026-11-28 pass (warm-up + SM clock pinned at 1380 MHz)
 
-Every run was preceded by a 3 × 256-token warm-up. Both RTX 3060 models were resident simultaneously (shared 12 GB), so their timings are pessimistic.
+Every run was preceded by a 3 × 256-token warm-up with the V100 SM clock pinned (`nvidia-smi -lgc 1380`). Unpinned, this card can sit at ~1042 MHz with no throttle flag and read 25–35% slow. Both RTX 3060 models share one 12 GB card.
 
 | Model | Hardware | Solved | s/chal |
 |---|---|---|---|
-| Qwen3.8-27B (Lapilli) | V100 32GB | 9/10 | 7.67 |
-| Qwen3.8-27B (ninfer) | V100 32GB | 9/10 | 6.83 |
-| Qwen3.6-35B-A3B (ninfer) | V100 32GB | 8/10 | 9.73 |
-| Qwen3.6-35B-A3B oQ4e MTP d2 | M1 Ultra 64GB | 8/10 | 17.17 |
-| Ternary-Bonsai-2.5-27B | RTX 3060 12GB | 9/10 | 18.69 |
-| Inkling 2 Mini (Lapilli) | V100 32GB | 10/10 | 21.19 |
-| Qwen3.6-35B-A3B | RTX 3060 12GB | 7/10 | 34.72 |
-| Inkling 2 Mini (ninfer) | V100 32GB | 10/10 | 54.45 |
+| Qwen3.8-27B (ninfer) | V100 32GB | 10/10 | **6.07** |
+| Qwen3.8-27B (Lapilli) | V100 32GB | 8/10 | 9.02 |
+| Qwen3.6-35B-A3B oQ4e MTP d2 | M1 Ultra 64GB | 8/10 | 9.48 |
+| Qwen3.6-35B-A3B (ninfer) | V100 32GB | 8/10 | 15.44 |
+| Qwen3.6-35B-A3B | RTX 3060 12GB | 8/10 | 17.92 |
+| Inkling 2 Mini (Lapilli) | V100 32GB | 10/10 | 18.57 |
+| Ternary-Bonsai-2.5-27B | RTX 3060 12GB | 8/10 | 30.12 |
+| Inkling 2 Mini (ninfer) | V100 32GB | 9/10 | 82.27 |
 
-Warm-up mattered most for Lapilli Qwen (10.03 → 7.67 s/chal) and Inkling (65.48 → 54.45). Full tables, incl. llm-benchmark, in `results/RESULTS-2026-11-28.md`.
+`task_09` failed in 6 of 8 runs this pass. Full tables, incl. llm-benchmark, in `results/RESULTS-2026-11-28.md`.
