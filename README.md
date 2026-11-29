@@ -38,6 +38,7 @@ Every run was preceded by a 3 × 256-token warm-up with the V100 SM clock pinned
 | Model | Hardware | Think | Solved | s/chal |
 |---|---|---|---|---|
 | Qwen3.8-27B (ninfer) | V100 32GB | off | 10/10 | **6.07** |
+| Qwen3.8-Flash-Next Q2_0 (Strata) | V100 32GB | off | 9/10 | 7.89 |
 | Qwen3.8-27B (Lapilli) | V100 32GB | off | 8/10 | 9.02 |
 | Qwen3.6-35B-A3B oQ4e MTP d2 | M1 Ultra 64GB | off | 8/10 | 9.48 |
 | Qwen3.6-35B-A3B (ninfer) | V100 32GB | off | 8/10 | 15.44 |
