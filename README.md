@@ -49,3 +49,5 @@ Every run was preceded by a 3 × 256-token warm-up with the V100 SM clock pinned
 All non-Inkling rows send `enable_thinking: false` (+ `chat_template_kwargs`); Bonsai reasons by default and is disabled per request. Inkling cannot switch reasoning off, so its wall includes a reasoning floor. An earlier same-day pass with `reasoning_effort: "low"` on the V100 27B measured 10/10 @ 16.44 (ninfer) and 10/10 @ 24.71 s/chal (Lapilli).
 
 `task_09` failed in 6 of 8 runs this pass. Full tables, incl. llm-benchmark, in `results/RESULTS-2026-11-28.md`.
+
+Full-suite quality numbers (81 prompts / 810 points) for the same hardware are published in the `lprokopets/llm-benchmark` README (2026-11-29 pass). That pass ran the V100 with a 190 W power cap to hold HBM ≤ 80 °C; agentbench rows above were taken at the stock 250 W limit.
