@@ -52,3 +52,19 @@ All non-Inkling rows send `enable_thinking: false` (+ `chat_template_kwargs`); B
 `task_09` failed in 6 of 8 runs this pass. Full tables, incl. llm-benchmark, in `results/RESULTS-2026-11-28.md`.
 
 Full-suite quality numbers (81 prompts / 810 points) for the same hardware are published in the `lprokopets/llm-benchmark` README (2026-11-29 pass). That pass ran the V100 with a 190 W power cap to hold HBM ≤ 80 °C; agentbench rows above were taken at the stock 250 W limit.
+
+## 2026-12-04 pass — Qwen4-35B-A3B family (14 tasks)
+
+Local champion run. Mac Studio M1 Ultra 64 GB, oMLX 0.8.5, MTP d2, thinking off,
+n-gram/PLE table SSD-offloaded to the external drive.
+
+| Model | Solved | Wall | s/chal |
+|---|---|---|---|
+| Qwen4-35B-A3B oQ6e-mtp | 13/14 | 159 s | **12.23** |
+| Qwen4-35B-A3B oQ4e-mtp | 13/14 | 185 s | 14.24 |
+| GPT-6 Luna (cloud, 11-29 pass) | 14/14 | 127 s | 9.08 |
+
+llm-benchmark full-suite: oQ6e 710/810 @ 24.1 min (73.1 tok/s), oQ4e 660/810
+@ 23.3 min — vs Jundot Qwen3.6 736/810 @ 40.8 min. The 6.9-bit oQ6e recovers
+the oQ4e reasoning losses at identical speed. Full tables:
+`results/RESULTS-2026-12-04.md`.
