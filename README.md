@@ -26,6 +26,7 @@ Authored 2026-11-23.
 | GPT-6 Luna (cloud) | 10/10 | 8.04 |
 | v100 qwen27b (no-think) | 8/10 | 9.83 |
 | Jundot Qwen3.6-35B oQ4e (local) | 9/10 | 12.25 |
+| Qwen3.6-35B-A3B UD-Q3_K_M (local, 3060 rig, RustingStrata 1.4.1, thinking budget 768) | 8/10 | 25.17 |
 | DeepSeek v4.1 Flash (cloud) | 9/10 | 29.64 |
 | Gemma-4-26B QAT (local) | 9/10 | 34.86 |
 | Inkling-2-Mini oQ4e (local, omlx 0.8.4) | 10/10 | 45.51 |
