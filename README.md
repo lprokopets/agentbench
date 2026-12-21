@@ -107,7 +107,7 @@ task_04 9.95 s, task_05 7.72 s, task_06 51.77 s, task_07 17.24 s,
 task_08 10.27 s, task_09 40.61 s, task_10 17.38 s, task_11 49.56 s,
 task_12 12.82 s, task_13 33.32 s, task_14 172.73 s.
 
-llm-benchmark full-suite: 608/810 @ 46.1 min (34.7 tok/s); AIME 15/20,
-GPQA 12/20, MMLU-Pro 14/20, quality 198/210. The `widgets` response correctly
-answered "5 minutes" but was misscored 0 by `score_widgets` (see
-`lprokopets/llm-benchmark` README 2026-12-20 pass).
+llm-benchmark full-suite: 618/810 @ 46.1 min (34.7 tok/s); AIME 15/20,
+GPQA 12/20, MMLU-Pro 14/20, quality 208/210. Rescored 2026-12-21 after fixing
+`score_widgets` to accept the `widgets` response's markdown phrasing
+("The answer is **5 minutes**.").
