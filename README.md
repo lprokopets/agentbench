@@ -91,3 +91,23 @@ llm-benchmark full-suite: oQ6e 710/810 @ 24.1 min (73.1 tok/s), oQ4e 660/810
 @ 23.3 min — vs Jundot Qwen3.6 736/810 @ 40.8 min. The 6.9-bit oQ6e recovers
 the oQ4e reasoning losses at identical speed. Full tables:
 `results/RESULTS-2026-12-04.md`.
+
+## 2026-12-20 pass — Qwen4-35B-A3B Compact (Strata, GTX 1080 Ti)
+
+GTX 1080 Ti 11 GB (Pascal, sm_61), Strata Terminal 0.2.36, CUDA 12 engine,
+Qwen4-35B-A3B Compact, 32K context, thinking off, temperature 0.2 (harness
+defaults). Single run, stock clocks.
+
+| Model | Solved | Attempts | Wall | s/chal |
+|---|---|---|---|---|
+| Qwen4-35B-A3B Compact (Strata) | 14/14 | 27 | 502 s | **35.89** |
+
+Per-task walls: task_01 19.08 s, task_02 36.11 s, task_03 23.85 s,
+task_04 9.95 s, task_05 7.72 s, task_06 51.77 s, task_07 17.24 s,
+task_08 10.27 s, task_09 40.61 s, task_10 17.38 s, task_11 49.56 s,
+task_12 12.82 s, task_13 33.32 s, task_14 172.73 s.
+
+llm-benchmark full-suite: 608/810 @ 46.1 min (34.7 tok/s); AIME 15/20,
+GPQA 12/20, MMLU-Pro 14/20, quality 198/210. The `widgets` response correctly
+answered "5 minutes" but was misscored 0 by `score_widgets` (see
+`lprokopets/llm-benchmark` README 2026-12-20 pass).
