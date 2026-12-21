@@ -43,6 +43,17 @@ First **14/14** recorded on the 14-task battery. See
 | Qwen4-35B-A3B oQ6e MTP d2 (oMLX) | M1 Ultra 64GB | off | 13/14 | 12.23 |
 | OXIL 0.2.1 Mistral 5 Nano 95B Q2.5-FITQ | M1 Ultra 64GB | on | 11/14 | 206.56 |
 
+### 2026-12-21 pass — OXIL Swift-Qwen4-35B-A3B MLX-4bit + DFlash2
+
+See `results/RESULTS-2026-12-21-swift-qwen4.md`. Thinking-on is the extra
+solve (task_02); both miss 09/11/13/14. Speed lane, not a quality lane —
+behind Mistral 14/14 @ 14.36 and oQ6e 13/14 @ 12.23.
+
+| Model | Hardware | Think | Solved | s/chal |
+|---|---|---|---|---|
+| OXIL 0.2.1 Swift-Qwen4-35B MLX-4bit | M1 Ultra 64GB | off | 9/14 | **30.26** |
+| OXIL 0.2.1 Swift-Qwen4-35B MLX-4bit | M1 Ultra 64GB | on | **10/14** | 76.83 |
+
 ### 2026-11-28 pass (warm-up + SM clock pinned at 1380 MHz)
 
 Every run was preceded by a 3 × 256-token warm-up with the V100 SM clock pinned (`nvidia-smi -lgc 1380`). Unpinned, this card can sit at ~1042 MHz with no throttle flag and read 25–35% slow. Both RTX 3060 models share one 12 GB card.
