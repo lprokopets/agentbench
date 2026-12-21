@@ -32,6 +32,17 @@ Authored 2026-11-23.
 | Inkling-2-Mini oQ4e (local, omlx 0.8.4) | 10/10 | 45.51 |
 | v100 qwen27b (full think) | 10/10 | 165.85 |
 
+### 2026-12-21 pass — OXIL Mistral 5 Nano 95B Q2.5-FITQ-MTP (thinking off)
+
+First **14/14** recorded on the 14-task battery. See
+`results/RESULTS-2026-12-21.md`.
+
+| Model | Hardware | Think | Solved | s/chal |
+|---|---|---|---|---|
+| OXIL 0.2.1 Mistral 5 Nano 95B Q2.5-FITQ | M1 Ultra 64GB | off | **14/14** | **14.36** |
+| Qwen4-35B-A3B oQ6e MTP d2 (oMLX) | M1 Ultra 64GB | off | 13/14 | 12.23 |
+| OXIL 0.2.1 Mistral 5 Nano 95B Q2.5-FITQ | M1 Ultra 64GB | on | 11/14 | 206.56 |
+
 ### 2026-11-28 pass (warm-up + SM clock pinned at 1380 MHz)
 
 Every run was preceded by a 3 × 256-token warm-up with the V100 SM clock pinned (`nvidia-smi -lgc 1380`). Unpinned, this card can sit at ~1042 MHz with no throttle flag and read 25–35% slow. Both RTX 3060 models share one 12 GB card.
