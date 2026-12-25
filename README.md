@@ -32,6 +32,16 @@ Authored 2026-11-23.
 | Inkling-2-Mini oQ4e (local, omlx 0.8.4) | 10/10 | 45.51 |
 | v100 qwen27b (full think) | 10/10 | 165.85 |
 
+### 2026-12-24 pass — OXIL v0.2.10 Mistral 5 Nano 95B Q2.5-FITQ-MTP
+
+See [the dated results](results/RESULTS-2026-12-24.md). One run per mode on the
+14-task battery; this repeat scored 13/14 in both modes.
+
+| Mode | Solved | Attempts | Wall | s/chal |
+|---|---|---|---|---|
+| thinking off | 13/14 | 22 | 160.7 s | **12.36** |
+| thinking on | 13/14 | 18 | 1,037.7 s | 79.82 |
+
 ### 2026-12-21 pass — OXIL Mistral 5 Nano 95B Q2.5-FITQ-MTP (thinking off)
 
 First **14/14** recorded on the 14-task battery. See
