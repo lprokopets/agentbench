@@ -27,10 +27,15 @@ First Cascade bracket on the 14-task battery. See
 | Mode | Solved | Attempts | Wall | s/chal |
 |---|---|---|---|---|
 | thinking off | 8/14 | 34 | 784.5 s | **98.06** |
+| thinking on | 9/14 | 31 | 6,480.8 s | 720.08 |
 
-Failure shape is edge-case, not structural: five of six misses fail the last
-hidden test after a near-right first attempt (`1 failed, 12 passed`). The repair
-loop does not converge, so attempts 2–4 buy wall-clock without solves. On the
+Thinking buys **one extra solve for 8.3× the wall clock**. In thinking-off mode
+the failure shape is edge-case, not structural: five of six misses fail the last
+hidden test after a near-right first attempt (`1 failed, 12 passed`), and the
+repair loop does not converge, so attempts 2–4 buy wall-clock without solves. In
+thinking-on mode four tasks fail at pytest *collection* instead — the reply
+exhausts `max_tokens: 8192` while still inside the thinking block, so the code
+block arrives truncated and the module cannot be imported. On the
 same endpoint the 21-prompt llm-benchmark suite scored 166/210 with thinking on,
 losing 4 prompts to the 16K thinking cap.
 

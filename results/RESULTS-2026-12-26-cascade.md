@@ -13,7 +13,14 @@ oMLX 0.8.9 on `http://100.76.50.111:8000/v1`.
 
 | Mode | Solved | Attempts | Wall | s/chal |
 |---|---|---|---|---|
-| thinking off | **8/14** | 34 | 784.5 s | **98.06** |
+| thinking off | 8/14 | 34 | 784.5 s | **98.06** |
+| thinking on | 9/14 | 31 | 6,480.8 s | 720.08 |
+
+Thinking buys **one extra solve for 8.3× the wall clock**. Tasks 02/09/11/13
+fail in thinking mode with `1 error` at test collection, not with assertion
+failures: the reply exhausts `max_tokens: 8192` while still inside the thinking
+block and the code block arrives truncated, so pytest cannot even import the
+module. Thinking-off fails those same tasks on real assertions instead.
 
 Run: `harness.py --model Nemotron-Cascade-3-30B-A3B-oQ2.7e-TG-16G --base-url http://100.76.50.111:8000 --label cascade-30b-oq2.7e-nothink`
 
@@ -33,6 +40,29 @@ Run: `harness.py --model Nemotron-Cascade-3-30B-A3B-oQ2.7e-TG-16G --base-url htt
 | task_12 crdt | yes | 1 | 12.4 | 12 passed |
 | task_13 alloc | no | 4 | 226.8 | 2 failed, 11 passed |
 | task_14 gmatch | no | 4 | 209.2 | 5 failed, 7 passed |
+
+### thinking on (`--extra '{"enable_thinking": true, "max_tokens": 8192}'`)
+
+| Task | Solved | Attempts | Wall (s) | Last pytest |
+|---|---|---|---|---|
+| task_01 round | yes | 1 | 31.9 | 9 passed |
+| task_02 csvparser | no | 4 | 897.3 | 1 error (truncated reply) |
+| task_03 scheduler | yes | 1 | 54.7 | 7 passed |
+| task_04 ratelimit | yes | 1 | 31.0 | 8 passed |
+| task_05 retry | yes | 1 | 29.3 | 5 passed |
+| task_06 rolling | yes | 1 | 21.1 | 6 passed |
+| task_07 report | yes | 1 | 20.0 | 5 passed |
+| task_08 keystore | yes | 2 | 43.7 | 7 passed |
+| task_09 trunc | no | 4 | 1,195.7 | 1 error (truncated reply) |
+| task_10 migrate | yes | 1 | 243.2 | 8 passed |
+| task_11 plog | no | 4 | 1,216.8 | 1 error (truncated reply) |
+| task_12 crdt | yes | 2 | 291.7 | 12 passed |
+| task_13 alloc | no | 4 | 1,205.1 | 1 error (truncated reply) |
+| task_14 gmatch | no | 4 | 1,199.4 | 11 failed, 1 passed |
+
+Note the inversion vs thinking-off: `task_07 report` goes from a 4-attempt miss
+to a 1-attempt solve, while four tasks that failed on assertions now fail on
+truncation instead.
 
 Failure shape: five of six misses fail on the **last** hidden test after the
 first attempt is nearly right (`1 failed, 12 passed`; `2 failed, 11 passed`).
