@@ -19,6 +19,25 @@ Authored 2026-11-23.
 - `run_gauntlet.sh` / `run_cloud.sh` — local / OpenRouter brackets.
 - `results/` — not committed (machine-local endpoints and model labels).
 
+### 2026-12-26 pass — Nemotron-Cascade-3-30B-A3B oQ2.7e (oMLX, M4 Mac mini 24 GB)
+
+First Cascade bracket on the 14-task battery. See
+[the dated results](results/RESULTS-2026-12-26-cascade.md).
+
+| Mode | Solved | Attempts | Wall | s/chal |
+|---|---|---|---|---|
+| thinking off | 8/14 | 34 | 784.5 s | **98.06** |
+
+Failure shape is edge-case, not structural: five of six misses fail the last
+hidden test after a near-right first attempt (`1 failed, 12 passed`). The repair
+loop does not converge, so attempts 2–4 buy wall-clock without solves. On the
+same endpoint the 21-prompt llm-benchmark suite scored 166/210 with thinking on,
+losing 4 prompts to the 16K thinking cap.
+
+Environment note: `harness.py` invokes pytest with `--timeout=30`, so that venv
+needs **pytest + pytest-timeout**, not just pytest — without the plugin every
+attempt fails on argument parsing and the run looks like a 0/14 model.
+
 ## Model comparison (10 tasks, 4 attempts, s/challenge)
 | Model | Solved | s/chal |
 |---|---|---|
