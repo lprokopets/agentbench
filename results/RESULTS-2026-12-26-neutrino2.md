@@ -39,11 +39,23 @@ so it is the strongest reasoner measured here but nowhere near the fastest.
 | task_13 | no | 4 | 182.1 | 1 warning, 1 error in 0.06s |
 | task_14 | no | 4 | 398.3 | 1 warning, 1 error in 0.07s |
 
-Four of the five misses (`task_09`, `task_11`, `task_13`, `task_14`) fail at
-pytest **collection**, not on assertions — the reply runs into the harness's
+Three of the five misses (`task_09`, `task_13`, `task_14`) fail at pytest
+**collection**, not on assertions — the reply runs into the harness's
 `max_tokens: 4096` and the code block arrives truncated, so the module cannot be
-imported. Only `task_02` fails on real assertions (`1 failed, 11 passed`). The
-9/14 therefore understates the model: the cap, not the code, blocks those four.
+imported. `task_02` and `task_11` fail on real assertions (`1 failed, 11 passed`).
+
+### Control run — same five tasks at `max_tokens: 8192`, thinking off
+
+Raising only the cap (`--tasks 02,09,11,13,14 --extra '{"max_tokens": 8192}'`)
+recovers **one** of the five: `task_13` solves on attempt 3. `task_09` and
+`task_14` still fail with collection errors at 4,096+ tokens of output, so the
+cap was not their whole story — they need more room still, or they degenerate.
+`task_02` and `task_11` fail identically with 4× the budget (`1 failed, 12
+passed`), which is a genuine edge-case miss, not truncation.
+
+So thinking-off lands at **10/14** with a generous cap, not the 13/14 a pure
+truncation story would predict. The honest reading: the 4096 cap costs one
+solve; the other four misses are real.
 
 ### thinking on
 

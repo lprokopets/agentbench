@@ -53,11 +53,13 @@ See [the dated results](results/RESULTS-2026-12-26-neutrino2.md).
 | thinking off (`max_tokens` 4096) | 9/14 | 36 | 1,461.0 s | 162.34 |
 | thinking on (`max_tokens` 8192) | **14/14** | 26 | 2,009.8 s | **143.56** |
 
-Clean sweep with thinking on. Thinking-off's 9/14 understates it: four of the
-five misses die at pytest *collection* on truncated replies at the 4096-token
-cap. Against the Cascade bracket run the same day (8/14 off @ 98.06, 9/14 on
-@ 720.08), Neutrino gains five solves from thinking while getting faster per
-challenge.
+Clean sweep with thinking on. Thinking-off's 9/14 is not just a token-cap
+artefact: a control run on the five misses at `max_tokens: 8192` recovers only
+`task_13`, leaving `task_09`/`task_14` still collection-erroring and
+`task_02`/`task_11` failing on real assertions — effectively 10/14 with a
+generous cap. Against the Cascade bracket run the same day (8/14 off @ 98.06,
+9/14 on @ 720.08), Neutrino gains five solves from thinking while getting
+faster per challenge.
 
 ## Model comparison (10 tasks, 4 attempts, s/challenge)
 | Model | Solved | s/chal |
