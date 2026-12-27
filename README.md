@@ -43,6 +43,20 @@ Environment note: `harness.py` invokes pytest with `--timeout=30`, so that venv
 needs **pytest + pytest-timeout**, not just pytest — without the plugin every
 attempt fails on argument parsing and the run looks like a 0/14 model.
 
+### 2026-12-27 pass — Qwen4-35B-A3B on Splash 1.9.2 (M4 Mac mini 24 GB) — 13/14
+
+See [the dated results](results/RESULTS-2026-12-27-qwen4-splash.md).
+`splash serve` with UD-Q4_K_M (36 GB) + DFlash2 draft, 1M ctx, thinking on.
+
+| Label | Solved | Attempts | Wall | s/chal |
+|---|---|---|---|---|
+| qwen4-splash | **13/14** | 27 | 539.8 s | **41.53** |
+
+Fastest pass on this box: 41.53 s/chal vs 143.56 for Neutrino-2 and 720.08 for
+Cascade thinking on. Sole miss `task_11` is a real assertion failure (1 failed /
+12 passed on all four attempts), not truncation. llm-benchmark: 697/810 @
+187.3 min, 14.1 answer tok/s — best full-suite score recorded here.
+
 ### 2026-12-26 pass — Neutrino-2 (Fermion Research, 4.8 GB) — 14/14 thinking on
 
 See [the dated results](results/RESULTS-2026-12-26-neutrino2.md).

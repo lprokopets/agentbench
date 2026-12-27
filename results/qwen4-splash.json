@@ -1,0 +1,340 @@
+{
+  "label": "qwen4-splash",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-Q4_K_M",
+  "base_url": "http://100.76.50.111:8000",
+  "solved": 13,
+  "total": 14,
+  "attempts_total": 27,
+  "total_wall_s": 539.8,
+  "wall_s_incl_overhead": 540.0,
+  "score_wall_per_solved": 41.53,
+  "tasks": [
+    {
+      "task": "task_01",
+      "attempts": [
+        {
+          "attempt": 1,
+          "gen_wall": 15.8,
+          "exec_wall": 6.48,
+          "out_tokens": 0,
+          "passed": true,
+          "pytest_tail": "9 passed, 1 warning in 0.05s"
+        }
+      ],
+      "solved": true,
+      "solved_at_attempt": 1,
+      "task_wall": 22.28
+    },
+    {
+      "task": "task_02",
+      "attempts": [
+        {
+          "attempt": 1,
+          "gen_wall": 23.38,
+          "exec_wall": 0.29,
+          "out_tokens": 0,
+          "passed": false,
+          "pytest_tail": "2 failed, 10 passed, 1 warning in 0.02s"
+        },
+        {
+          "attempt": 2,
+          "gen_wall": 7.2,
+          "exec_wall": 0.28,
+          "out_tokens": 0,
+          "passed": false,
+          "pytest_tail": "2 failed, 10 passed, 1 warning in 0.01s"
+        },
+        {
+          "attempt": 3,
+          "gen_wall": 8.0,
+          "exec_wall": 0.22,
+          "out_tokens": 0,
+          "passed": false,
+          "pytest_tail": "1 failed, 11 passed, 1 warning in 0.01s"
+        },
+        {
+          "attempt": 4,
+          "gen_wall": 10.32,
+          "exec_wall": 0.28,
+          "out_tokens": 0,
+          "passed": true,
+          "pytest_tail": "12 passed, 1 warning in 0.01s"
+        }
+      ],
+      "solved": true,
+      "solved_at_attempt": 4,
+      "task_wall": 49.97
+    },
+    {
+      "task": "task_03",
+      "attempts": [
+        {
+          "attempt": 1,
+          "gen_wall": 10.4,
+          "exec_wall": 0.25,
+          "out_tokens": 0,
+          "passed": false,
+          "pytest_tail": "6 failed, 1 passed, 1 warning in 0.02s"
+        },
+        {
+          "attempt": 2,
+          "gen_wall": 3.84,
+          "exec_wall": 0.26,
+          "out_tokens": 0,
+          "passed": false,
+          "pytest_tail": "1 failed, 6 passed, 1 warning in 0.02s"
+        },
+        {
+          "attempt": 3,
+          "gen_wall": 3.58,
+          "exec_wall": 0.17,
+          "out_tokens": 0,
+          "passed": true,
+          "pytest_tail": "7 passed, 1 warning in 0.01s"
+        }
+      ],
+      "solved": true,
+      "solved_at_attempt": 3,
+      "task_wall": 18.5
+    },
+    {
+      "task": "task_04",
+      "attempts": [
+        {
+          "attempt": 1,
+          "gen_wall": 8.59,
+          "exec_wall": 0.19,
+          "out_tokens": 0,
+          "passed": true,
+          "pytest_tail": "8 passed, 1 warning in 0.01s"
+        }
+      ],
+      "solved": true,
+      "solved_at_attempt": 1,
+      "task_wall": 8.78
+    },
+    {
+      "task": "task_05",
+      "attempts": [
+        {
+          "attempt": 1,
+          "gen_wall": 5.35,
+          "exec_wall": 0.18,
+          "out_tokens": 0,
+          "passed": true,
+          "pytest_tail": "5 passed, 1 warning in 0.00s"
+        }
+      ],
+      "solved": true,
+      "solved_at_attempt": 1,
+      "task_wall": 5.53
+    },
+    {
+      "task": "task_06",
+      "attempts": [
+        {
+          "attempt": 1,
+          "gen_wall": 9.22,
+          "exec_wall": 0.25,
+          "out_tokens": 0,
+          "passed": true,
+          "pytest_tail": "6 passed, 1 warning in 0.06s"
+        }
+      ],
+      "solved": true,
+      "solved_at_attempt": 1,
+      "task_wall": 9.47
+    },
+    {
+      "task": "task_07",
+      "attempts": [
+        {
+          "attempt": 1,
+          "gen_wall": 6.57,
+          "exec_wall": 0.24,
+          "out_tokens": 0,
+          "passed": false,
+          "pytest_tail": "1 warning, 1 error in 0.06s"
+        },
+        {
+          "attempt": 2,
+          "gen_wall": 18.86,
+          "exec_wall": 0.19,
+          "out_tokens": 0,
+          "passed": false,
+          "pytest_tail": "1 failed, 4 passed, 1 warning in 0.01s"
+        },
+        {
+          "attempt": 3,
+          "gen_wall": 8.74,
+          "exec_wall": 0.15,
+          "out_tokens": 0,
+          "passed": true,
+          "pytest_tail": "5 passed, 1 warning in 0.00s"
+        }
+      ],
+      "solved": true,
+      "solved_at_attempt": 3,
+      "task_wall": 34.75
+    },
+    {
+      "task": "task_08",
+      "attempts": [
+        {
+          "attempt": 1,
+          "gen_wall": 8.29,
+          "exec_wall": 0.15,
+          "out_tokens": 0,
+          "passed": true,
+          "pytest_tail": "7 passed, 1 warning in 0.01s"
+        }
+      ],
+      "solved": true,
+      "solved_at_attempt": 1,
+      "task_wall": 8.44
+    },
+    {
+      "task": "task_09",
+      "attempts": [
+        {
+          "attempt": 1,
+          "gen_wall": 14.25,
+          "exec_wall": 0.22,
+          "out_tokens": 0,
+          "passed": false,
+          "pytest_tail": "1 failed, 8 passed, 1 warning in 0.01s"
+        },
+        {
+          "attempt": 2,
+          "gen_wall": 13.91,
+          "exec_wall": 0.22,
+          "out_tokens": 0,
+          "passed": false,
+          "pytest_tail": "1 failed, 8 passed, 1 warning in 0.01s"
+        },
+        {
+          "attempt": 3,
+          "gen_wall": 140.42,
+          "exec_wall": 0.26,
+          "out_tokens": 0,
+          "passed": true,
+          "pytest_tail": "9 passed, 1 warning in 0.01s"
+        }
+      ],
+      "solved": true,
+      "solved_at_attempt": 3,
+      "task_wall": 169.28
+    },
+    {
+      "task": "task_10",
+      "attempts": [
+        {
+          "attempt": 1,
+          "gen_wall": 17.6,
+          "exec_wall": 0.93,
+          "out_tokens": 0,
+          "passed": true,
+          "pytest_tail": "8 passed, 1 warning in 0.02s"
+        }
+      ],
+      "solved": true,
+      "solved_at_attempt": 1,
+      "task_wall": 18.53
+    },
+    {
+      "task": "task_11",
+      "attempts": [
+        {
+          "attempt": 1,
+          "gen_wall": 20.51,
+          "exec_wall": 0.34,
+          "out_tokens": 0,
+          "passed": false,
+          "pytest_tail": "1 failed, 12 passed, 1 warning in 0.02s"
+        },
+        {
+          "attempt": 2,
+          "gen_wall": 31.99,
+          "exec_wall": 0.35,
+          "out_tokens": 0,
+          "passed": false,
+          "pytest_tail": "1 failed, 12 passed, 1 warning in 0.02s"
+        },
+        {
+          "attempt": 3,
+          "gen_wall": 25.34,
+          "exec_wall": 0.25,
+          "out_tokens": 0,
+          "passed": false,
+          "pytest_tail": "1 failed, 12 passed, 1 warning in 0.02s"
+        },
+        {
+          "attempt": 4,
+          "gen_wall": 17.87,
+          "exec_wall": 0.27,
+          "out_tokens": 0,
+          "passed": false,
+          "pytest_tail": "1 failed, 12 passed, 1 warning in 0.02s"
+        }
+      ],
+      "solved": false,
+      "task_wall": 96.92
+    },
+    {
+      "task": "task_12",
+      "attempts": [
+        {
+          "attempt": 1,
+          "gen_wall": 11.15,
+          "exec_wall": 0.27,
+          "out_tokens": 0,
+          "passed": true,
+          "pytest_tail": "12 passed, 1 warning in 0.01s"
+        }
+      ],
+      "solved": true,
+      "solved_at_attempt": 1,
+      "task_wall": 11.42
+    },
+    {
+      "task": "task_13",
+      "attempts": [
+        {
+          "attempt": 1,
+          "gen_wall": 18.87,
+          "exec_wall": 1.26,
+          "out_tokens": 0,
+          "passed": false,
+          "pytest_tail": "1 failed, 12 passed, 1 warning in 0.04s"
+        },
+        {
+          "attempt": 2,
+          "gen_wall": 24.92,
+          "exec_wall": 0.6,
+          "out_tokens": 0,
+          "passed": true,
+          "pytest_tail": "13 passed, 1 warning in 0.02s"
+        }
+      ],
+      "solved": true,
+      "solved_at_attempt": 2,
+      "task_wall": 45.65
+    },
+    {
+      "task": "task_14",
+      "attempts": [
+        {
+          "attempt": 1,
+          "gen_wall": 40.04,
+          "exec_wall": 0.28,
+          "out_tokens": 0,
+          "passed": true,
+          "pytest_tail": "12 passed, 1 warning in 0.02s"
+        }
+      ],
+      "solved": true,
+      "solved_at_attempt": 1,
+      "task_wall": 40.32
+    }
+  ]
+}
