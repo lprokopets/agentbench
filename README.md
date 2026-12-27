@@ -61,6 +61,26 @@ generous cap. Against the Cascade bracket run the same day (8/14 off @ 98.06,
 9/14 on @ 720.08), Neutrino gains five solves from thinking while getting
 faster per challenge.
 
+### 2026-12-26 pass — Qwen4-35B-A3B Compact (Strata, P104-100 8 GB, thinking off)
+
+Qwen4-35B-A3B Compact (Strata 0.2.36, CUDA 12 engine 0.1.94) on an NVIDIA
+P104-100 8 GB (GP104 mining card, sm_61, PCIe Gen1 x1). Thinking off, 32K
+context, pictures off. See [dated results](results/RESULTS-2026-12-26-qwen4-p104.md).
+
+| Model | Solved | Attempts | Wall | s/chal |
+|---|---|---|---|---|
+| Qwen4-35B-A3B Compact (Strata, P104-100 8 GB) | 11/14 | 26 | 1,184.1 s | **107.64** |
+
+Same model/settings on the previous GTX 1080 Ti 11 GB card scored 14/14 at
+35.89 s/chal. Here the 8 GB card keeps fewer experts in VRAM and the PCH x1
+slot caps PCIe at Gen1 x1 (0.2 GB/s measured); this single run missed
+`task_03` (all 7 hidden tests failed on all 4 attempts), `task_09` (3/9) and
+`task_14` (1/12 after attempt 2). All misses are assertion failures, not
+token-cap truncations.
+
+llm-benchmark full-suite (81 prompts): **647/810 @ 94.4 min** (17.2 tok/s) —
+AIME 16/20, GPQA 13/20, MMLU-Pro 15/20, quality 207/210.
+
 ## Model comparison (10 tasks, 4 attempts, s/challenge)
 | Model | Solved | s/chal |
 |---|---|---|
