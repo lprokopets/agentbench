@@ -43,6 +43,22 @@ Environment note: `harness.py` invokes pytest with `--timeout=30`, so that venv
 needs **pytest + pytest-timeout**, not just pytest — without the plugin every
 attempt fails on argument parsing and the run looks like a 0/14 model.
 
+### 2026-12-26 pass — Neutrino-2 (Fermion Research, 4.8 GB) — 14/14 thinking on
+
+See [the dated results](results/RESULTS-2026-12-26-neutrino2.md).
+`fermion serve neutrino-2`, 5.47 GB resident + 303 MB Fermion-KV at 32K.
+
+| Mode | Solved | Attempts | Wall | s/chal |
+|---|---|---|---|---|
+| thinking off (`max_tokens` 4096) | 9/14 | 36 | 1,461.0 s | 162.34 |
+| thinking on (`max_tokens` 8192) | **14/14** | 26 | 2,009.8 s | **143.56** |
+
+Clean sweep with thinking on. Thinking-off's 9/14 understates it: four of the
+five misses die at pytest *collection* on truncated replies at the 4096-token
+cap. Against the Cascade bracket run the same day (8/14 off @ 98.06, 9/14 on
+@ 720.08), Neutrino gains five solves from thinking while getting faster per
+challenge.
+
 ## Model comparison (10 tasks, 4 attempts, s/challenge)
 | Model | Solved | s/chal |
 |---|---|---|
