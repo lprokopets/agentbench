@@ -57,6 +57,19 @@ from truncated replies. First run crashed the harness on a 120 s pytest
 timeout wrapping an infinite-loop solution — `TimeoutExpired.stdout` is bytes;
 `harness.py` now decodes it. llm-benchmark: 584/810 @ 252.4 min.
 
+### 2026-12-28 pass — Qwen4-35B-A3B MLX-24GB (botdevhq, mlx-serve) — 11/14
+
+See [the dated results](results/RESULTS-2026-12-28-qwen4-botdevhq.md).
+`botdev start 24gb` → mlx-serve v26.12.4-botdev.12, 32K ctx, MTP, 13.9 GiB
+resident, PLE table disk-mapped.
+
+| Label | Solved | Attempts | Wall | s/chal |
+|---|---|---|---|---|
+| qwen4-botdevhq | **11/14** | 27 | 371.4 s | **33.76** |
+
+Most tasks solved first try in 5–9 s. Misses `task_09`, `task_11`, `task_14`
+(assertion failures). llm-benchmark: 725/810 @ 146.1 min.
+
 ### 2026-12-27 pass — Qwen4-35B-A3B on Sushi 1.11.2 (M4 Mac mini 24 GB) — 12/14
 
 See [the dated results](results/RESULTS-2026-12-27-qwen4-sushi.md).
