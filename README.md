@@ -43,6 +43,19 @@ Environment note: `harness.py` invokes pytest with `--timeout=30`, so that venv
 needs **pytest + pytest-timeout**, not just pytest — without the plugin every
 attempt fails on argument parsing and the run looks like a 0/14 model.
 
+### 2026-12-27 pass — Qwen4-35B-A3B on Sushi 1.11.2 (M4 Mac mini 24 GB) — 12/14
+
+See [the dated results](results/RESULTS-2026-12-27-qwen4-sushi.md).
+`sushi serve` with Sushi-STQ-3bpw pack (53 GB on disk, 17.8 GB resident), MTP on.
+
+| Label | Solved | Attempts | Wall | s/chal |
+|---|---|---|---|---|
+| qwen4-sushi | **12/14** | 23 | 378.6 s | **31.55** |
+
+Fastest pass on this box. Misses `task_09` and `task_14` are real assertion
+failures on all four attempts. llm-benchmark: **717/810** @ 121.9 min, 21.1
+answer tok/s — highest full-suite score here.
+
 ### 2026-12-27 pass — Qwen4-35B-A3B on Splash 1.9.2 (M4 Mac mini 24 GB) — 13/14
 
 See [the dated results](results/RESULTS-2026-12-27-qwen4-splash.md).
