@@ -57,6 +57,18 @@ from truncated replies. First run crashed the harness on a 120 s pytest
 timeout wrapping an infinite-loop solution — `TimeoutExpired.stdout` is bytes;
 `harness.py` now decodes it. llm-benchmark: 584/810 @ 252.4 min.
 
+### 2026-12-28 pass — Gemma 4 26B-A4B IT QAT Q4_0, text-only, thinking off — 11/14
+
+See [the dated results](results/RESULTS-2026-12-28-gemma4-26b-qat-nothink.md).
+`llama-server` (llama.cpp 1.2.0), no mmproj, q8_0 KV, 32K ctx, 14.3 GB RSS.
+
+| Label | Solved | Attempts | Wall | s/chal |
+|---|---|---|---|---|
+| gemma4-26b-qat-nothink | **11/14** | 28 | 1524.8 s | **138.62** |
+
+Same count as botdevhq at 4x the time per challenge. Misses `task_02`,
+`task_11`, `task_14`. llm-benchmark: 628/810 @ 79.7 min.
+
 ### 2026-12-28 pass — Qwen4-35B-A3B MLX-24GB (botdevhq, mlx-serve) — 11/14
 
 See [the dated results](results/RESULTS-2026-12-28-qwen4-botdevhq.md).
