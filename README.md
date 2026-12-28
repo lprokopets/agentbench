@@ -43,6 +43,20 @@ Environment note: `harness.py` invokes pytest with `--timeout=30`, so that venv
 needs **pytest + pytest-timeout**, not just pytest — without the plugin every
 attempt fails on argument parsing and the run looks like a 0/14 model.
 
+### 2026-12-27 pass — Qwen4-35B-A3B on dotori (M4 Mac mini 24 GB) — 9/14
+
+See [the dated results](results/RESULTS-2026-12-27-qwen4-dotori.md).
+`uvx dotori serve` on the 32.7 GB SSD-offload pack (~7 GB resident), 32K ctx.
+
+| Label | Solved | Attempts | Wall | s/chal |
+|---|---|---|---|---|
+| qwen4-dotori | **9/14** | 35 | 4975.3 s | **552.81** |
+
+Slowest pass here (~17x Sushi). Three of five misses fail pytest collection
+from truncated replies. First run crashed the harness on a 120 s pytest
+timeout wrapping an infinite-loop solution — `TimeoutExpired.stdout` is bytes;
+`harness.py` now decodes it. llm-benchmark: 584/810 @ 252.4 min.
+
 ### 2026-12-27 pass — Qwen4-35B-A3B on Sushi 1.11.2 (M4 Mac mini 24 GB) — 12/14
 
 See [the dated results](results/RESULTS-2026-12-27-qwen4-sushi.md).

@@ -90,7 +90,10 @@ def run_task(task_dir, base_url, api_key, model, max_attempts=4, extra=None):
             out = pr.stdout
         except subprocess.TimeoutExpired as e:
             ok = False
-            out = (e.stdout or "") + "\nEXEC TIMEOUT (120s) — your code likely has an infinite loop; use an efficient algorithm and no blocking waits."
+            so = e.stdout or ""
+            if isinstance(so, bytes):
+                so = so.decode(errors="replace")
+            out = so + "\nEXEC TIMEOUT (120s) — your code likely has an infinite loop; use an efficient algorithm and no blocking waits."
         exec_dt = time.monotonic() - texec
         log["attempts"].append({
             "attempt": attempt, "gen_wall": round(dt, 2), "exec_wall": round(exec_dt, 2),
